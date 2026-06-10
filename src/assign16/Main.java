@@ -12,7 +12,6 @@ public class Main {
 					}
 				}
 				return max_Weight;
-				
 	}
 
 	public static void main(String[] args) {
